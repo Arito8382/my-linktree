@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", sans-serif;
+}
+
+/* Reset dasar */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: #020617; /* Slate-950 (Sangat gelap tapi bukan hitam mati) */
+  color: white;
+  min-height: 100vh;
+}
+
